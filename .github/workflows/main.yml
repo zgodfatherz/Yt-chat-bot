@@ -1,20 +1,8 @@
 name: T1 Ranjha Auto Chat Farmer
 
 on:
-  schedule:
-    # Afternoon Window: 2:00 PM, 2:20 PM, 3:00 PM, 3:30 PM, 4:30 PM IST
-    - cron: '30 8 * * *'
-    - cron: '50 8 * * *'
-    - cron: '30 9 * * *'
-    - cron: '0 10 * * *'
-    - cron: '0 11 * * *'
-    # Night Window: 9:55 PM, 10:15 PM, 10:45 PM, 11:30 PM, 12:30 AM, 1:30 AM IST
-    - cron: '25 16 * * *'
-    - cron: '45 16 * * *'
-    - cron: '15 17 * * *'
-    - cron: '0 18 * * *'
-    - cron: '0 19 * * *'
-    - cron: '0 20 * * *'
+  
+    
   workflow_dispatch:
     inputs:
       video_id:
